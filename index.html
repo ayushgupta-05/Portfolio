@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayush Gupta | Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+    <nav class="navbar" id="main-nav">
+      <div class="navbar-container">
+        <a href="#" class="logo-link">
+          <h1 class="logo">Ayush Gupta </h1>
+        </a>
+        <div class="nav-info">
+          <a href="#about" class="nav-link" data-section="about">About</a>
+          <a href="#projects" class="nav-link" data-section="projects"
+            >Projects</a
+          >
+          <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+          <a
+            href="#certifications"
+            class="nav-link"
+            data-section="certifications"
+            >Certifications</a
+          >
+          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+          <button
+            id="darkModeToggle"
+            class="dark-mode-btn"
+            aria-label="Toggle dark mode"
+          >
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="about" class="info section">
+      <div class="heading">
+        <h1>Hello, I'm <span class="name-highlight">Ayush Gupta</span></h1>
+        <p class="title-text">Full-Stack Developer</p>
+      </div>
+      <div class="about-container">
+        <div class="profile-column">
+          <img src="media/ayush.png" alt="Ayush Gupta" class="displayPic" />
+          <div class="social-profile-links">
+            <a
+              href="https://github.com/ayushgupta-05"
+              class="social-profile-link"
+              target="_blank"
+              aria-label="GitHub"
+            >
+              <i class="fab fa-github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/ayushgupta5"
+              class="social-profile-link"
+              target="_blank"
+              aria-label="LinkedIn"
+            >
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a
+              href="#"
+              class="social-profile-link"
+              aria-label="Email"
+            >
+              <i class="far fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+        <div class="info-about">
+          <p class="para-about">
+            I'm a <span class="highlight">B.Tech CSE student</span> passionate
+            about creating elegant, functional web applications with clean code.
+            My expertise spans React, Node.js, and modern JavaScript, with a
+            focus on building responsive, user-friendly interfaces and robust
+            backend systems. <br /><br />
+            When I'm not coding, I maintain balance through fitness and sports — a
+            disciplined approach I bring to both my personal and professional
+            life.
+          </p>
+          <div class="hero-cta">
+            <a href = "https://drive.google.com/file/d/190hioff3By--UvanpmFHqIl2vzMTZunF/view?usp=drive_link"
+              id="resumeDownloadBtn"
+              class="download-btn"
+              target="_blank"
+            >
+              <i class="fas fa-file-download"></i> Resume
+          </a>
+            <a href="#projects" class="view-work-btn">
+              View My Work <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="custom-divider" />
+
+  <div id="projects" class="projects section" id="main-content">
+      <div class="heading" data-aos="fade-up">
+        <h1>Projects</h1>
+      </div>
+
+      <!-- Project Filter Buttons -->
+      <!-- <div class="project-filter" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="other">Other</button>
+      </div> -->
+
+      <div class="project-grid">
+        <!-- Project 1 (CookVerse) -->
+        <!-- Project 6 detail descriptions (down below) -->
+        <div
+          class="project-item frontend"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="project-card">
+            <div class="project-image">
+              <img src="media/CookVerse.png" alt="CookVerse platform" loading="lazy" onerror="this.src='https://via.placeholder.com/600x360?text=ProConnect+Image+Pending';" />
+              <div class="project-overlay">
+                <div class="project-preview">
+                  <div class="overlay-tech-stack">
+                    <span class="tech-badge">Raect</span>
+                    <span class="tech-badge">Tailwind CSS</span>
+                    <!-- <span class="tech-badge">React</span> -->
+                    <!-- <span class="tech-badge">Next.js</span> -->
+                    <!-- <span class="tech-badge">Redux</span> -->
+                  </div>
+                  <button class="preview-btn" data-project="project6">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 id="project6-title">CookVerse</h3>
+              <div class="tech-stack" id="project6-tech">
+                <span class="tech-badge">Front-end</span>
+                <!-- <span class="tech-badge">MongoDB</span> -->
+                <!-- <span class="tech-badge">Express</span> -->
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">Tailwind CSS</span>
+                <!-- <span class="tech-badge">Redux</span> -->
+              </div>
+              <p id="project6-summary">CookVerse is a modern, frontend-focused web application built with React that allows users to explore a wide variety of global recipes by fetching real-time data from the TheMealDB API. The application provides an intuitive interface for discovering dishes from different regions, searching meals by name or ingredients, and viewing detailed reciepe.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 (formerly Project 1) -->
+        <!-- Project 1 -->
+        <div
+          class="project-item frontend"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="project-card">
+            <div class="project-image">
+              <img src="media/Type2Image.png" alt="Type2Image project" loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-preview">
+                  <div class="overlay-tech-stack">
+                    <!-- <span class="tech-badge">MongoDB</span> -->
+                    <!-- <span class="tech-badge">Express</span> -->
+                    <span class="tech-badge">React</span>
+                    <span class="tech-badge">Tailwind CSS</span>
+                  </div>
+                  <button class="preview-btn" data-project="project1">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Type2Image</h3>
+              <div class="tech-stack">
+                <span class="tech-badge">Front-end</span>
+                <!-- <span class="tech-badge">MongoDB</span> -->
+                <!-- <span class="tech-badge">Express</span> -->
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">Tailwind CSS</span>
+              </div>
+              <p>
+                Type2Image is a modern image search web app powered by the Pixabay API, allowing users to instantly discover high-quality images by typing keywords. It features a fast, mobile-responsive interface with category browsing, infinite scrolling, and the ability to save favorite images.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project-2 -->
+        <div
+          class="project-item fullstack"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="project-card">
+            <div class="project-image">
+              <img src="media/TMU-SKILLUP.png" alt="LMS project" loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-preview">
+                  <div class="overlay-tech-stack">
+                    <span class="tech-badge">React</span>
+                    <span class="tech-badge">MongoDB</span>
+                    <span class="tech-badge">Express</span>
+                    <span class="tech-badge">Node.js</span>
+                  </div>
+                  <button class="preview-btn" data-project="project2">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>TMU-SKILLUP (LMS)</h3>
+              <div class="tech-stack">
+                <span class="tech-badge">Fullstack</span>
+                <span class="tech-badge">MongoDB</span>
+                <span class="tech-badge">Express</span>
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">Node.js</span>
+              </div>
+              <p>
+                TMU-SKILLUP LMS is a smart learning management system designed to empower students with industry-relevant skills through structured courses, interactive content. It bridges the gap between academic learning and real-world applications by offering flexible, skill-focused training in one unified platform.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 7 - Therapist Website -->
+        <!-- <div
+          class="project-item frontend"
+          data-aos="fade-up"
+          data-aos-delay="120"
+        >
+          <div class="project-card">
+            <div class="project-image">
+              <img src="media/Therapist_Website.png" alt="Therapist Website" loading="lazy" onerror="this.src='https://via.placeholder.com/600x360?text=Therapist+Website';" />
+              <div class="project-overlay">
+                <div class="project-preview">
+                  <div class="overlay-tech-stack">
+                    <span class="tech-badge">Next.js</span>
+                    <span class="tech-badge">Tailwind CSS</span>
+                  </div>
+                  <button class="preview-btn" data-project="project7">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 id="project7-title">Therapist Website</h3>
+              <div class="tech-stack" id="project7-tech">
+                <span class="tech-badge">Frontend</span>
+                <span class="tech-badge">Next.js</span>
+                <span class="tech-badge">Tailwind CSS</span>
+              </div>
+              <p id="project7-summary">Therapist website built with Next.js and Tailwind CSS focusing on clean UI and accessibility.</p>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- Project-3 -->
+        <!-- <div
+          class="project-item frontend"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="project-card">
+            <div class="project-image">
+              <img src="media/WeatherApp.png" alt="Weather App" loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-preview">
+                  <div class="overlay-tech-stack">
+                    <span class="tech-badge">React</span>
+                  </div>
+                  <button class="preview-btn" data-project="project3">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>WeatherApp</h3>
+              <div class="tech-stack">
+                <span class="tech-badge">Frontend</span>
+                <span class="tech-badge">React</span>
+              </div>
+              <p>
+                Developed a WeatherApp with features like real-time weather
+                updates, location-based forecasts, and user-friendly interface.
+              </p>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- Project 4 -->
+        <!-- <div
+          class="project-item frontend"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <div class="project-card">
+            <div class="project-image">
+              <img src="media/ToDoList.png" alt="To-Do List" loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-preview">
+                  <div class="overlay-tech-stack">
+                    <span class="tech-badge">React</span>
+                  </div>
+                  <button class="preview-btn" data-project="project4">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>To-Do List</h3>
+              <div class="tech-stack">
+                <span class="tech-badge">Frontend</span>
+                <span class="tech-badge">React</span>
+              </div>
+              <p>To-Do List Using React with state management.</p>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- Project 5 -->
+        <!-- <div
+          class="project-item frontend"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="project-card">
+            <div class="project-image">
+              <img src="media/spotify.png" alt="Spotify clone" loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-preview">
+                  <div class="overlay-tech-stack">
+                    <span class="tech-badge">HTML</span>
+                    <span class="tech-badge">CSS</span>
+                  </div>
+                  <button class="preview-btn" data-project="project5">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Spotify Clone</h3>
+              <div class="tech-stack">
+                <span class="tech-badge">Frontend</span>
+                <span class="tech-badge">HTML</span>
+                <span class="tech-badge">CSS</span>
+              </div>
+              <p>Front-end clone of the Spotify website using HTML and CSS.</p>
+            </div>
+          </div>
+        </div> -->
+
+      </div>
+
+  <!-- (ProConnect block relocated above; duplicate removed) -->
+        <!-- Project 1 Modal (Type2Image) -->
+    <div id="project1-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="project1-title">
+          <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+      <h2 id="project1-title">Type2Image</h2>
+              <div class="modal-tags">
+                <!-- <span class="tech-badge"><i class="fab fa-node-js"></i> MongoDB</span> -->
+                <!-- <span class="tech-badge"><i class="fas fa-server"></i> Express</span> -->
+                <span class="tech-badge"><i class="fab fa-react"></i> React</span>
+                <span class="tech-badge"><i class="fas fa-wind"></i> Tailwind CSS</span>
+                <span class="tech-badge"><i class="fas fa-desktop"></i> Front-end</span>
+              </div>
+            </div>
+            <div class="modal-body">
+              <div class="modal-image-container">
+                <div class="modal-image">
+                  <img src="media/Type2Image.png" alt="Type2Image project" loading="lazy" />
+                </div>
+                <div class="tech-overview">
+                  <h4>Technologies Used</h4>
+                  <div class="tech-grid">
+                    <!-- <span class="tech-item"><i class="fab fa-node-js"></i> MongoDB</span> -->
+                    <!-- <span class="tech-item"><i class="fas fa-server"></i> Express</span> -->
+                    <span class="tech-item"><i class="fab fa-react"></i> React</span>
+                    <span class="tech-item"><i class="fas fa-wind"></i> Tailwind CSS</span>
+                    <span class="tech-item"><i class="fas fa-project-diagram"></i> Pixabay API</span>
+                    <span class="tech-item"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+                    <!-- <span class="tech-item"><i class="fas fa-cloud"></i> Cloudinary</span> -->
+                  </div>
+                </div>
+              </div>
+              <div class="modal-details">
+                <div class="modal-section">
+                  <h3><i class="fas fa-info-circle"></i> Project Overview</h3>
+                  <p>
+                    Type2Image is a modern image search web app powered by the Pixabay API, allowing users to instantly discover high-quality images by typing keywords. It features a fast, mobile-responsive interface with category browsing, infinite scrolling, and the ability to save favorite images.
+                  </p>
+                </div>
+                <div class="modal-section">
+                  <h3><i class="fas fa-list-ul"></i> Key Features</h3>
+                  <ul class="feature-list">
+                    <li>Real-time image search using Pixabay API</li>
+                    <li>Pinterest-style masonry layout (no empty gaps)</li>
+                    <li> Fully mobile-responsive & touch-friendly UI</li>
+                    <li> Category-based browsing</li>
+                    <li> Category-based browsing</li>
+                  </ul>
+                </div>
+                <div class="modal-section">
+                  <h3><i class="fas fa-code"></i> Technical Approach</h3>
+                  <p>
+                    Type2Image is built using React for a modular, component-based frontend and Tailwind CSS for responsive, utility-first styling. The application integrates the Pixabay API to fetch images dynamically based on user input, handling asynchronous requests, state management, and error handling efficiently. This approach ensures a fast, scalable, and user-friendly image search experience using modern frontend practices.
+                  </p>
+                </div>
+                <div class="modal-links">
+                  <a href="https://type2-image.vercel.app/" class="modal-btn primary-btn" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-globe"></i> Live Demo
+                  </a>
+                  <a href="https://github.com/ayushgupta-05/Type2Image.git" class="modal-btn secondary-btn" target="_blank">
+                    <i class="fab fa-github"></i> View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 Modal -->
+        <!-- TMU-SKILLUP LMS -->
+    <div id="project2-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="project2-title">
+          <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+      <h2 id="project2-title">TMU-SKILLUP – LMS</h2>
+              <div class="modal-tags">
+                <span class="tech-badge"
+                  ><i class="fas fa-server"></i> MongoDB</span
+                >
+                <span class="tech-badge"
+                  ><i class="fab fa-node-js"></i> Express</span
+                >
+                <span class="tech-badge"
+                  ><i class="fab fa-react"></i> React</span
+                >
+                <span class="tech-badge"
+                  ><i class="fab fa-node"></i> Node.js</span
+                >
+                <span class="tech-badge"
+                  ><i class="fas fa-layer-group"></i> Fullstack</span
+                >
+              </div>
+            </div>
+            <div class="modal-body">
+              <div class="modal-image-container">
+                <div class="modal-image">
+                  <img src="media/TMU-SKILLUP.png" alt="TMU-SKILLUP project" loading="lazy" />
+                </div>
+                <div class="tech-overview">
+                  <h4>Technologies Used</h4>
+                  <div class="tech-grid">
+                    <span class="tech-item"
+                      ><i class="fas fa-server"></i> MongoDB</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fab fa-node-js"></i> Express</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fab fa-react"></i> React</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fab fa-node"></i> Node.js</span
+                    >
+                    <!-- <span class="tech-item"
+                      ><i class="fas fa-chart-line"></i> Chart.js</span
+                    > -->
+                    <!-- <span class="tech-item"
+                      ><i class="fas fa-lock"></i> JWT</span
+                    > -->
+                  </div>
+                </div>
+              </div>
+              <div class="modal-details">
+                <div class="modal-section">
+                  <h3><i class="fas fa-info-circle"></i> Project Overview</h3>
+                  <p>
+                    TMU-SKILLUP LMS is a smart learning management system designed to empower students with industry-relevant skills through structured courses, interactive content. It bridges the gap between academic learning and real-world applications by offering flexible, skill-focused training in one unified platform.
+                  </p>
+                </div>
+
+                <div class="modal-section">
+                  <h3><i class="fas fa-list-ul"></i> Key Features</h3>
+                  <ul class="feature-list">
+                    <li>Stream lectures seamlessly within the LMS.</li>
+                    <li>ersonalized Dashboard & Progress Tracking</li>
+                    <li>Secure Authentication & Role-Based Access</li>
+                    <li>Stripe Integration for Payments</li>
+                    <li>Mobile-Friendly Design, Accessible anytime, anywhere.</li>
+                  </ul>
+                </div>
+
+                <div class="modal-section">
+                  <h3><i class="fas fa-code"></i> Technical Approach</h3>
+                  <p>
+                    TMU-SKILLUP is built using the MERN stack (MongoDB, Express, React, Node.js), with a strong focus on performance, scalability, and responsive design to deliver a smooth and efficient learning management experience across devices.
+                  </p>
+                </div>
+
+                <div class="modal-links">
+                  <a
+                    href="https://lms-frontend-five-virid.vercel.app/"
+                    class="modal-btn primary-btn"
+                    target="_blank"
+                  >
+                    <i class="fas fa-globe"></i> Live Demo
+                  </a>
+                  <a href="https://github.com/ayushgupta-05/LMS.git" class="modal-btn secondary-btn"
+                  target="_blank">
+                    <i class="fab fa-github"></i> View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 Modal -->
+    <!-- <div id="project3-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="project3-title">
+          <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+      <h2 id="project3-title">Weather App</h2>
+              <div class="modal-tags">
+                <span class="tech-badge"
+                  ><i class="fab fa-react"></i> React</span
+                >
+                <span class="tech-badge"
+                  ><i class="fas fa-desktop"></i> Frontend</span
+                >
+                <span class="tech-badge"><i class="fas fa-cloud"></i> API</span>
+              </div>
+            </div>
+            <div class="modal-body">
+              <div class="modal-image-container">
+                <div class="modal-image">
+                  <img src="media/WeatherApp.png" alt="Weather App project" loading="lazy" />
+                </div>
+                <div class="tech-overview">
+                  <h4>Technologies Used</h4>
+                  <div class="tech-grid">
+                    <span class="tech-item"
+                      ><i class="fab fa-react"></i> React</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fab fa-css3"></i> CSS3</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fab fa-js"></i> JavaScript</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fas fa-cloud"></i> Weather API</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fas fa-location-arrow"></i> Geolocation</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="modal-details">
+                <div class="modal-section">
+                  <h3>
+                    <i class="fas fa-info-circle"></i> Weather App – Live
+                    Weather Forecast
+                  </h3>
+                  <p>
+                    A responsive web app built with React that displays
+                    real-time weather information by fetching data from a public
+                    weather API. Users can search for any city to view current
+                    temperature, weather conditions, and more.
+                  </p>
+                </div>
+
+                <div class="modal-section">
+                  <h3><i class="fas fa-list-ul"></i> Key Features</h3>
+                  <ul class="feature-list">
+                    <li>Real-time weather updates</li>
+                    <li>Location-based forecasts</li>
+                    <li>City search functionality</li>
+                    <li>5-day weather prediction</li>
+                    <li>Responsive design for all devices</li>
+                  </ul>
+                </div>
+
+                <div class="modal-section">
+                  <h3><i class="fas fa-code"></i> Technical Approach</h3>
+                  <p>
+                    Built with React and modern JavaScript, this application
+                    uses fetch API to retrieve data from external weather
+                    services. The UI dynamically changes based on the current
+                    weather conditions.
+                  </p>
+                </div>
+
+                <div class="modal-links">
+                  <a href="#" class="modal-btn secondary-btn">
+                    <i class="fab fa-github"></i> View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- Project 4 Modal -->
+    <!-- <div id="project4-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="project4-title">
+          <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+      <h2 id="project4-title">To-Do List</h2>
+              <div class="modal-tags">
+                <span class="tech-badge"
+                  ><i class="fab fa-react"></i> React</span
+                >
+                <span class="tech-badge"
+                  ><i class="fas fa-desktop"></i> Frontend</span
+                >
+              </div>
+            </div>
+            <div class="modal-body">
+              <div class="modal-image-container">
+                <div class="modal-image">
+                  <img src="media/ToDoList.png" alt="To-Do List" loading="lazy" />
+                </div>
+                <div class="tech-overview">
+                  <h4>Technologies Used</h4>
+                  <div class="tech-grid">
+                    <span class="tech-item"
+                      ><i class="fab fa-react"></i> React</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fab fa-css3"></i> CSS3</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fab fa-js"></i> JavaScript</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fas fa-database"></i> Local Storage</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="modal-details">
+                <div class="modal-section">
+                  <h3><i class="fas fa-info-circle"></i> Project Overview</h3>
+                  <p>
+                    A feature-rich task management application built with React
+                    that helps users organize their tasks with categories,
+                    priorities, and filtering options.
+                  </p>
+                </div>
+
+                <div class="modal-section">
+                  <h3><i class="fas fa-list-ul"></i> Key Features</h3>
+                  <ul class="feature-list">
+                    <li>Task creation, editing, and deletion</li>
+                    <li>Task categorization and priority levels</li>
+                    <li>Filter and sorting options</li>
+                    <li>Local storage for persistence</li>
+                    <li>Dark/light theme toggle</li>
+                  </ul>
+                </div>
+
+                <div class="modal-section">
+                  <h3><i class="fas fa-code"></i> Technical Approach</h3>
+                  <p>
+                    This React application demonstrates effective state
+                    management, component organization, and responsive design
+                    principles. Uses local browser storage to maintain task data
+                    between sessions.
+                  </p>
+                </div>
+
+                <div class="modal-links">
+                  <a href="#" class="modal-btn secondary-btn">
+                    <i class="fab fa-github"></i> View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- Project 5 Modal -->
+    <!-- <div id="project5-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="project5-title">
+          <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+      <h2 id="project5-title">Spotify Clone</h2>
+              <div class="modal-tags">
+                <span class="tech-badge"
+                  ><i class="fab fa-html5"></i> HTML</span
+                >
+                <span class="tech-badge"
+                  ><i class="fab fa-css3-alt"></i> CSS</span
+                >
+                <span class="tech-badge"
+                  ><i class="fas fa-desktop"></i> Frontend</span
+                >
+              </div>
+            </div>
+            <div class="modal-body">
+              <div class="modal-image-container">
+                <div class="modal-image">
+                  <img src="media/spotify.png" alt="Spotify clone" loading="lazy" />
+                </div>
+                <div class="tech-overview">
+                  <h4>Technologies Used</h4>
+                  <div class="tech-grid">
+                    <span class="tech-item"
+                      ><i class="fab fa-html5"></i> HTML5</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fab fa-css3-alt"></i> CSS3</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fab fa-js"></i> JavaScript</span
+                    >
+                    <span class="tech-item"
+                      ><i class="fas fa-mobile-alt"></i> Responsive Design</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="modal-details">
+                <div class="modal-section">
+                  <h3><i class="fas fa-info-circle"></i> Project Overview</h3>
+                  <p>
+                    A pixel-perfect clone of the Spotify web interface with
+                    responsive design, custom animations, and a focus on visual
+                    fidelity to the original platform.
+                  </p>
+                </div>
+
+                <div class="modal-section">
+                  <h3><i class="fas fa-list-ul"></i> Key Features</h3>
+                  <ul class="feature-list">
+                    <li>Responsive design for all device sizes</li>
+                    <li>Custom CSS animations and transitions</li>
+                    <li>Interactive UI elements like carousels and cards</li>
+                    <li>Dark mode interface</li>
+                    <li>Accurate recreation of Spotify's design language</li>
+                  </ul>
+                </div>
+
+                <div class="modal-section">
+                  <h3><i class="fas fa-code"></i> Technical Approach</h3>
+                  <p>
+                    This project focuses on advanced CSS techniques including
+                    Flexbox, Grid, and CSS variables for a maintainable
+                    codebase. Special attention was given to performance and
+                    animation fluidity.
+                  </p>
+                </div>
+
+                <div class="modal-links">
+                  <a
+                    href="https://github.com/vedant2672/Spotify-UI"
+                    class="modal-btn secondary-btn"
+                  >
+                    <i class="fab fa-github"></i> View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- Project 6 Modal - CookVerse -->
+    <div id="project6-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="project6-title-heading">
+          <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+      <h2 id="project6-title-heading">
+                CookVerse
+              </h2>
+              <div class="modal-tags" id="project6-modal-tags">
+                <span class="tech-badge"
+                  ><i class="fas fa-desktop"></i> Front-end</span
+                >
+                <!-- <span class="tech-badge"
+                  ><i class="fab fa-node-js"></i> MongoDB</span
+                > -->
+                <!-- <span class="tech-badge"
+                  ><i class="fas fa-server"></i> Express</span
+                > -->
+                <span class="tech-badge"
+                  ><i class="fab fa-react"></i> React</span
+                >
+                <span class="tech-badge"><i class="fas fa-wind"></i> Tailwind CSS</span>
+                <!-- <span class="tech-badge"
+                  ><i class="fas fa-code"></i> Next.js</span
+                > -->
+                <!-- <span class="tech-badge"
+                  ><i class="fas fa-project-diagram"></i> Redux</span
+                > -->
+              </div>
+            </div>
+            <div class="modal-body">
+              <div class="modal-image-container">
+                <div class="modal-image">
+                  <img
+                    id="project6-image"
+                    src="media/CookVerse.png" loading="lazy"
+                    alt="CookVerse Project"
+                    onerror="this.src='https://via.placeholder.com/800x450?text=ProConnect+Screenshot+Pending';"
+                  />
+                </div>
+                <div class="tech-overview">
+                  <h4>Technologies Used</h4>
+                  <div class="tech-grid" id="project6-tech-list">
+                    <!-- <span class="tech-item"
+                      ><i class="fab fa-node-js"></i> MongoDB</span
+                    > -->
+                    <!-- <span class="tech-item"
+                      ><i class="fas fa-server"></i> Express</span
+                    > -->
+                    <span class="tech-item"><i class="fab fa-react"></i> React</span>
+                    <span class="tech-item"><i class="fas fa-wind"></i> Tailwind CSS</span>
+                    <span class="tech-item"><i class="fas fa-project-diagram"></i> TheMealDB API</span>
+                    <span class="tech-item"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+                    <!-- <span class="tech-item"
+                      ><i class="fas fa-code"></i> Next.js</span
+                    > -->
+                    <!-- <span class="tech-item"
+                      ><i class="fas fa-project-diagram"></i> React-Redux</span
+                    > -->
+                    <!-- 
+                      
+                     -->
+                  </div>
+                </div>
+              </div>
+              <div class="modal-details">
+                <div class="modal-section">
+                  <h3><i class="fas fa-info-circle"></i> Project Overview</h3>
+                  <p id="project6-description">
+                    CookVerse is a modern, frontend-focused web application built with React that allows users to explore a wide variety of global recipes by fetching real-time data from the TheMealDB API. The application provides an intuitive interface for discovering dishes from different regions, searching meals by name or ingredients, and viewing detailed reciepe.
+                  </p>
+                </div>
+                <div class="modal-section">
+                  <h3><i class="fas fa-list-ul"></i> Key Features</h3>
+                  <ul class="feature-list" id="project6-features">
+                    <li>Search meals by name or keyword</li>
+                    <li>Detailed Recipe View: View ingredients, measurements, cooking instructions, and images</li>
+                    <li>Explore recipes by categories and cuisines</li>
+                    <li>Fetch and display data dynamically with smooth loading states</li>
+                    <li>Fully responsive design built with Tailwind CSS for all devices</li>
+                    <li>Optimized rendering for a smooth and seamless user experience</li>
+                  </ul>
+                </div>
+                <div class="modal-section">
+                  <h3><i class="fas fa-code"></i> Technical Approach</h3>
+                  <p id="project6-tech-approach">
+                    CookVerse is built using React for a modular, component-based frontend and Tailwind CSS for responsive, utility-first styling. The application integrates the TheMealDB API to fetch recipes dynamically based on user searches, handling asynchronous requests, state management, and error handling efficiently. This approach ensures a fast, scalable, and user-friendly recipe discovery experience using modern frontend practices.
+                  </p>
+                </div>
+                <div class="modal-links" id="project6-links">
+                  <a
+                    href="https://cook-verse-gold.vercel.app/"
+                    class="modal-btn primary-btn"
+                    id="project6-live-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fas fa-globe"></i> Live Demo
+                  </a>
+                  <a href="https://github.com/ayushgupta-05/CookVerse.git" class="modal-btn secondary-btn"
+                  target="_blank">
+                    <i class="fab fa-github"></i> View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Project 7 Modal - Therapist Website -->
+    <!-- <div id="project7-modal" class="project-modal" role="dialog" aria-modal="true" aria-labelledby="project7-title-heading">
+          <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+      <h2 id="project7-title-heading">Therapist Website</h2>
+              <div class="modal-tags" id="project7-modal-tags">
+                <span class="tech-badge"><i class="fas fa-desktop"></i> Frontend</span>
+                <span class="tech-badge"><i class="fas fa-code"></i> Next.js</span>
+                <span class="tech-badge"><i class="fas fa-wind"></i> Tailwind CSS</span>
+              </div>
+            </div>
+            <div class="modal-body">
+              <div class="modal-image-container">
+                <div class="modal-image">
+                  <img id="project7-image" src="media/Therapist_Website.png" alt="Therapist Website Screenshot" loading="lazy" onerror="this.src='https://via.placeholder.com/800x450?text=Therapist+Website';" />
+                </div>
+                <div class="tech-overview">
+                  <h4>Technologies Used</h4>
+                  <div class="tech-grid" id="project7-tech-list">
+                    <span class="tech-item"><i class="fas fa-code"></i> Next.js</span>
+                    <span class="tech-item"><i class="fas fa-wind"></i> Tailwind CSS</span>
+                    <span class="tech-item"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
+                    <span class="tech-item"><i class="fas fa-universal-access"></i> Accessibility</span>
+                  </div>
+                </div>
+              </div>
+              <div class="modal-details">
+                <div class="modal-section">
+                  <h3><i class="fas fa-info-circle"></i> Project Overview</h3>
+                  <p id="project7-description">A clean, responsive therapist website built with Next.js and Tailwind CSS to present services, qualifications, and contact pathways clearly for potential clients.</p>
+                </div>
+                <div class="modal-section">
+                  <h3><i class="fas fa-list-ul"></i> Key Features</h3>
+                  <ul class="feature-list" id="project7-features">
+                    <li>Service sections with concise descriptions</li>
+                    <li>Responsive layout optimized for mobile & desktop</li>
+                    <li>Fast navigation via Next.js routing</li>
+                    <li>Accessible, semantic components</li>
+                    <li>Contact / CTA emphasis for conversions</li>
+                  </ul>
+                </div>
+                <div class="modal-section">
+                  <h3><i class="fas fa-code"></i> Technical Approach</h3>
+                  <p id="project7-tech-approach">Implemented using Next.js pages for SEO-friendly routing and Tailwind CSS utility classes for rapid styling. Focused on performance, accessibility (ARIA & landmarks), and a scalable component structure ready for dynamic content.</p>
+                </div>
+                <div class="modal-links" id="project7-links">
+                  <a href="https://therapist-website-v8fg.vercel.app/" class="modal-btn primary-btn" id="project7-live-link" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-globe"></i> Live Demo
+                  </a>
+                  <a href="https://github.com/vedant2672/Therapist-Website" class="modal-btn secondary-btn" id="project7-code-link" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i> View Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> -->
+      </div>
+    </div>
+
+
+    <!-- Skills moved above Certifications -->
+    <hr class="custom-divider" />
+
+    <div id="skills" class="skills section">
+      <div class="heading" data-aos="fade-up">
+        <h1 class="gradient-text">Skills</h1>
+      </div>
+      <div class="skills-container">
+        <!-- Frontend Category -->
+        <div class="skills-category">
+          <h3 class="category-title" data-aos="fade-right">Frontend</h3>
+          <div class="skill-grid">
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="100">
+              <i class="fab fa-html5 skill-icons" title="HTML"></i>
+              <span class="skill-name">HTML</span>
+            </div>
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="150">
+              <i class="fab fa-css3-alt skill-icons" title="CSS"></i>
+              <span class="skill-name">CSS</span>
+            </div>
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="200">
+              <i class="fab fa-js skill-icons" title="JavaScript"></i>
+              <span class="skill-name">JavaScript</span>
+            </div>
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="250">
+              <i class="fab fa-react skill-icons" title="React"></i>
+              <span class="skill-name">React</span>
+            </div>
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="300">
+              <i class="fas fa-code skill-icons" title="Next.js"></i>
+              <span class="skill-name">Bootstrap</span>
+            </div>
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="350">
+              <i class="fas fa-wind skill-icons" title="Tailwind CSS"></i>
+              <span class="skill-name">Tailwind CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend Category -->
+        <div class="skills-category">
+          <h3 class="category-title" data-aos="fade-right">Backend</h3>
+          <div class="skill-grid">
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="100">
+              <i class="fab fa-java skill-icons" title="Java"></i>
+              <span class="skill-name">Java</span>
+            </div>
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="150">
+              <i class="fab fa-node-js skill-icons" title="Node.js"></i>
+              <span class="skill-name">Node.js</span>
+            </div>
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="200">
+              <i class="fas fa-server skill-icons" title="Express"></i>
+              <span class="skill-name">Express</span>
+            </div>
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="250">
+              <i class="fas fa-database skill-icons" title="MongoDB"></i>
+              <span class="skill-name">MongoDB</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other Skills Category -->
+        <div class="skills-category">
+          <h3 class="category-title" data-aos="fade-right">Tools & Other</h3>
+          <div class="skill-grid">
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="100">
+              <i class="fab fa-git-alt skill-icons" title="Git"></i>
+              <span class="skill-name">Git</span>
+            </div>
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="150">
+              <i class="fab fa-github skill-icons" title="GitHub"></i>
+              <span class="skill-name">GitHub</span>
+            </div>
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="200">
+              <i class="fas fa-terminal skill-icons" title="Command Line"></i>
+              <span class="skill-name">Command Line</span>
+            </div>
+            <div class="skill-item" data-aos="fade-up" data-aos-delay="250">
+              <i class="fas fa-code skill-icons" title="VS Code"></i>
+              <span class="skill-name">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="custom-divider" />
+
+    <div id="certifications" class="certifications section">
+      <div class="heading" data-aos="fade-up">
+        <h1 class="gradient-text">Certifications</h1>
+      </div>
+      <div class="certifications-container">
+        <!-- Certification 1 -->
+        <div class="certification-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="certification-icon">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+          <div class="certification-content">
+            <h3>  MERN Stack: All You Need to Know with Practical
+              Project</h3>
+            <div class="certification-details">
+              <p class="cert-issuer">Udemy</p>
+              <p class="cert-date">July, 2025</p>
+            </div>
+            <p class="cert-description">
+              Comprehensive full-stack web development course covering HTML,
+              CSS, JavaScript, React, Express.js,  Node.js, and MongoDB. Developed practical
+              skills through hands-on projects and real-world applications.
+            </p>
+            <div class="certification-actions">
+              <a
+                href="media/MERN Stack Certificate.pdf"
+                class="cert-link"
+                target="_blank"
+              >
+                View Certificate <i class="fas fa-external-link-alt"></i>
+              </a>
+              <p class="cert-credential">
+                Certificate No: UC-4ae1416d-18cb-4f61-8c15-105e6fc727ec
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certification 2 -->
+        <!-- <div class="certification-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="certification-icon">
+            <i class="fab fa-java"></i>
+          </div>
+          <div class="certification-content">
+            <h3>Core Java - Summer Internship</h3>
+            <div class="certification-details">
+              <p class="cert-issuer">Azure Skynet Solutions Pvt. Ltd.</p>
+              <p class="cert-date">June - July 2024</p>
+            </div>
+            <p class="cert-description">
+              Completed intensive summer internship program focused on Core Java
+              development. Gained hands-on experience with Java programming
+              fundamentals, object-oriented principles, and industry best
+              practices.
+            </p>
+            <div class="certification-actions">
+              <a
+                href="media/Internship Certificate.jpg"
+                class="cert-link"
+                target="_blank"
+              >
+                View Certificate <i class="fas fa-external-link-alt"></i>
+              </a>
+              <p class="cert-credential">Sr. No. AS/OTP/24/1009897</p>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- Certification 3 - NPTEL Certificate -->
+        <div class="certification-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="certification-icon">
+            <i class="fas fa-university"></i>
+          </div>
+          <div class="certification-content">
+            <h3>Programming in Java</h3>
+            <div class="certification-details">
+              <p class="cert-issuer">NPTEL - IIT Kharagpur</p>
+              <p class="cert-date">Jul-Oct 2024</p>
+            </div>
+            <p class="cert-description">
+              Successfully completed the NPTEL course on Programming in Java
+              offered by IIT Kharagpur. Gained expertise in Java syntax,
+              object-oriented programming, and software development principles.
+            </p>
+            <div class="certification-actions">
+              <a
+                href="media/Programming in Java.pdf"
+                class="cert-link"
+                target="_blank"
+              >
+                View Certificate <i class="fas fa-external-link-alt"></i>
+              </a>
+              <p class="cert-credential">Roll No: NPTEL24CS105S564300046</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certification 4 - Java Certificate -->
+        <div class="certification-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="certification-icon">
+            <i class="fab fa-java"></i>
+          </div>
+          <div class="certification-content">
+            <h3>Java Programming</h3>
+            <div class="certification-details">
+              <p class="cert-issuer">Spoken Tutorial Project, IIT Bombay</p>
+              <p class="cert-date">April 2024</p>
+            </div>
+            <p class="cert-description">
+              Completed comprehensive Java development program covering topics
+              including multithreading, collections framework, Java I/O, and
+              design patterns. Developed enterprise applications demonstrating
+              Java EE capabilities.
+            </p>
+            <div class="certification-actions">
+              <a
+                href="media/Java Training (1).pdf"
+                class="cert-link"
+                target="_blank"
+              >
+                View Certificate <i class="fas fa-external-link-alt"></i>
+              </a>
+              <p class="cert-credential">Certificate No. : 34791105MJ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certification 5 - C++ Training -->
+        <div class="certification-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="certification-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <div class="certification-content">
+            <h3>C++ Training</h3>
+            <div class="certification-details">
+              <p class="cert-issuer">Spoken Tutorial Project, IIT Bombay</p>
+              <p class="cert-date">January 2025</p>
+            </div>
+            <p class="cert-description">
+              Successfully completed C++ training organized by Teerthanker
+              Mahaveer University with course material provided by the Spoken
+              Tutorial Project, IIT Bombay. Passed the online examination with a
+              score of 72.00%.
+            </p>
+            <div class="certification-actions">
+              <a
+                href="media/C++.pdf"
+                class="cert-link"
+                target="_blank"
+              >
+                View Certificate <i class="fas fa-external-link-alt"></i>
+              </a>
+              <p class="cert-credential">Certificate No. : 3479110F0G</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certification 6 - C Certificate -->
+        <div class="certification-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="certification-icon">
+            <i class="fas fa-file-code"></i>
+          </div>
+          <div class="certification-content">
+            <h3>C Programming</h3>
+            <div class="certification-details">
+              <p class="cert-issuer">Spoken Tutorial Project, IIT Bombay</p>
+              <p class="cert-date">January 2024</p>
+            </div>
+            <p class="cert-description">
+              Mastered fundamental C programming concepts including memory
+              management, pointers, data structures, and algorithm
+              implementation. Completed hands-on projects demonstrating
+              proficiency in system-level programming.
+            </p>
+            <div class="certification-actions">
+              <a
+                href="media/C Training.pdf"
+                class="cert-link"
+                target="_blank"
+              >
+                View Certificate <i class="fas fa-external-link-alt"></i>
+              </a>
+              <p class="cert-credential">Certificate No. : 3479110P3X</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certification 7 - Git Certificate -->
+        <div class="certification-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="certification-icon">
+            <i class="fab fa-git-alt"></i>
+          </div>
+          <div class="certification-content">
+            <h3>Git & GitHub Mastery</h3>
+            <div class="certification-details">
+              <p class="cert-issuer">Spoken Tutorial Project, IIT Bombay</p>
+              <p class="cert-date">April 2025</p>
+            </div>
+            <p class="cert-description">
+              Achieved proficiency in version control using Git and GitHub.
+              Learned advanced branching strategies, conflict resolution,
+              rebasing, and collaborative workflow techniques for efficient team
+              development and continuous integration.
+            </p>
+            <div class="certification-actions">
+              <a
+                href="media/Git certificate.pdf"
+                class="cert-link"
+                target="_blank"
+              >
+                View Certificate <i class="fas fa-external-link-alt"></i>
+              </a>
+              <p class="cert-credential">Certificate No. : 34791100BT</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <!-- Removed duplicate Skills section after reordering -->
+
+    <div id="contact" class="contact section">
+      <div class="heading" data-aos="fade-up">
+        <h1 class="gradient-text">Get In Touch</h1>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info" data-aos="fade-up">
+          <h3>Let's Connect</h3>
+          <p>
+            I'm always interested in new opportunities, collaborations, and
+            connecting with fellow developers. Feel free to reach out through
+            any of the channels below.
+          </p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <span>login2ayushgupta@gmail.com</span>
+            </div>
+            <!-- <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <span>+91 9867321233</span>
+            </div> -->
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Uttar Pradesh, India</span>
+            </div>
+          </div>
+          <div class="social-contact-links">
+            <h4>Find me on</h4>
+            <div class="social-icons">
+              <a
+                href="https://github.com/ayushgupta-05"
+                class="social-contact-link"
+                target="_blank"
+              >
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a
+                href="https://www.linkedin.com/in/ayushgupta5"
+                class="social-contact-link"
+                target="_blank"
+              >
+                <i class="fab fa-linkedin"></i> LinkedIn
+              </a>
+              <!-- <a href="#" class="social-contact-link">
+                <i class="fab fa-instagram"></i> Instagram
+              </a> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <p>&copy; 2026 Ayush Gupta. All Rights Reserved.</p>
+        <div class="icons footer-socials">
+          <!-- <a
+            href="#"
+            class="social-links"
+            data-aos="fade-up"
+            data-aos-delay="100"
+            aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a> -->
+          <a
+            href="https://github.com/ayushgupta-05"
+            class="social-links"
+            data-aos="fade-up"
+            data-aos-delay="200"
+            aria-label="GitHub"
+            target="_blank"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/ayushgupta5"
+            class="social-links"
+            data-aos="fade-up"
+            data-aos-delay="300"
+            target="_blank"
+            aria-label="LinkedIn"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+        </div>
+        <p class="footer-text">
+          Made with <i class="fas fa-heart"></i> by Ayush Gupta
+        </p>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/js/all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
